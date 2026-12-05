@@ -25,12 +25,12 @@ Generator gate valve rising stem KITZ Fig. FG16F, DN50 sampai DN300, flange PN16
 
 1. Tutup SketchUp.
 2. Extension Manager > Install Extension -> pilih `dist/chiisa_gatevalve_v0.1.1.rbz`.
-3. Atau salin manual: `chiisa_gatevalve.rbz` dan folder `chiisa_gatevalve/` ke `%APPDATA%\SketchUp\SketchUp 20XX\SketchUp\Plugins\`.
+3. Atau salin manual: `chiisa_gatevalve.rb` dan folder `chiisa_gatevalve/` ke `%APPDATA%\SketchUp\SketchUp 20XX\SketchUp\Plugins\`.
 
 ## Struktur
 
 ```text
-chiisa_gatevalve.rb        # loader extension
+chiisa_gatevalve.rb           # loader extension
 chiisa_gatevalve/          # modul plugin + ikon
 _test/                     # uji headless (tanpa SketchUp)
 dist/                      # riwayat rbz
